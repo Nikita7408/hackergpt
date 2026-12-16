@@ -338,7 +338,7 @@
     return conversations[0];
   }
 
-  function defaultModel(provider){ return provider === "gemini" ? "gemini-2.0-flash" : "gpt-4o-mini"; }
+  function defaultModel(provider){ return provider === "gemini" ? "gemini-3.5-flash-lite" : "gpt-4o-mini"; }
   function hasCredentials(){
     return config.provider === "gemini" ? !!config.apiKey : !!config.workerUrl;
   }
